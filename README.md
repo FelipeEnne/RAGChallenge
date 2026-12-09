@@ -2,6 +2,8 @@
 
 This challenge compares three approaches to answering the same five questions about *Os Sertões*, by Euclides da Cunha. Each approach has its own notebook.
 
+**Status: Desafio RAG concluído.**
+
 | Notebook | Approach |
 | --- | --- |
 | `01_naive_rag.ipynb` | Naive RAG |
